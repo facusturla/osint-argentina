@@ -165,6 +165,7 @@ Estadísticas sociodemográficas, mapas y datos para análisis en bruto.
 *   [IGN - Instituto Geográfico Nacional](https://www.ign.gob.ar/) - Información geoespacial, mapas oficiales y capas GIS.
 *   [IDE - Infraestructura de Datos Espaciales](https://www.idera.gob.ar/) - Mapas interactivos y geoservicios de Argentina.
 *   [Base de Datos de Suelos (INTA)](https://geointa.inta.gob.ar/) - Información sobre tipos de suelos e imágenes satelitales agrícolas.
+*   [DEF.ar](https://def.ar/) - Base pública de datos de la defensa argentina: fuerzas, sistemas, bases, personal y programas, con buscador, mapa y enlace a la fuente de cada dato. Sitio independiente (no oficial) que usa solo fuentes públicas.
 
 ---
 
